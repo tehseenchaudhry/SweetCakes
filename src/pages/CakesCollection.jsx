@@ -23,12 +23,6 @@ const CakesCollection = () => {
 
           {/* Cakes Grid */}
           <div className="lg:w-3/4">
-            {/* Results Count */}
-            <div className="mb-6">
-              <p className="text-gray-600">
-                Showing <span className="font-bold text-[#4A2C2C]">{filteredCakes.length}</span> cakes
-              </p>
-            </div>
 
             {/* Cakes Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">

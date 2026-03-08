@@ -3,7 +3,6 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import { CakeProvider } from './context/CakeContext.jsx'
-// import { CakeProvider } from './context/CakeContext';
 
 
 createRoot(document.getElementById('root')).render(

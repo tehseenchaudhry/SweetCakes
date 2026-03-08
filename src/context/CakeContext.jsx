@@ -1,6 +1,6 @@
 import React, { createContext, useState } from 'react';
 
-// Create Context - export for direct useContext
+
 export const CakeContext = createContext();
 
 const allCakes = [
@@ -13,7 +13,7 @@ const allCakes = [
     weight: "4.4 lbs",  
     rating: 4.9,
     reviews: 89,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhUE5hN1Oif70DSbeE3oxF6yLxypQNrabuDw&s",
+    image: "https://liliyum.com/cdn/shop/products/whitefloralweddingcake_2400x.jpg?v=1666681719",
     occasion: "Wedding",
     flavor: "Vanilla",
     description: "A majestic white wedding cake decorated with elegant fondant flowers and pearl details. Perfect for your special day."
@@ -39,7 +39,7 @@ const allCakes = [
     weight: "4.4 lbs",  
     rating: 4.7,
     reviews: 78,
-    image: "https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=400",
+    image: "https://i.pinimg.com/736x/63/75/48/6375480f08cbbfc3f78c84331679d8b3.jpg",
     occasion: "Wedding",
     flavor: "Strawberry",
     description: "Light and fluffy strawberry cake with fresh strawberry filling. Perfect for spring weddings."
@@ -52,7 +52,7 @@ const allCakes = [
     weight: "6.6 lbs",  
     rating: 5.0,
     reviews: 112,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3E6CjHF7gDjAiuoZChttX2BCcynJyBMadhA&s",
+    image: "https://www.gracebakery.in/images/red-rose-wedding-cake.webp",
     occasion: "Wedding",
     flavor: "Red Velvet",
     description: "Stunning red velvet cake with cream cheese frosting. A showstopper for any wedding."
@@ -65,7 +65,7 @@ const allCakes = [
     weight: "4.4 lbs",  
     rating: 4.6,
     reviews: 56,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1k6TzPkF7sg2bV0pi6-yjiLwarc2UpXygjQ&s",
+    image: "https://i0.wp.com/3.bp.blogspot.com/-UPFpiK3m7ZE/WtkuBH_iULI/AAAAAAAAYVQ/yi4b_JDg-IQDLRKjjdDqKvHS_KjAdOADwCLcBGAs/s2048/vegan_pineapple_upsidedown_cake.jpg?ssl=1",
     occasion: "Wedding",
     flavor: "Pineapple",
     description: "Tropical pineapple cake with creamy frosting. A unique choice for summer weddings."
@@ -80,7 +80,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.4,
     reviews: 78,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVEbRyxWsdvNUWwF1eCQFrqs3cda7vUQiJiA&s",
+    image: "https://www.onceuponachef.com/images/2012/11/Vanilla-Birthday-Cake-18-1200x1480.jpg",
     occasion: "Birthday",
     flavor: "Vanilla",
     description: "Classic vanilla cake with buttercream frosting. Perfect for any birthday celebration."
@@ -106,7 +106,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 98,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRErPtl7FQfOCIgnt3B2pC21QiUraOaxo3Ocw&s",
+    image: "https://www.jocooks.com/wp-content/uploads/2024/06/strawberry-cake-1-30a.jpg",
     occasion: "Birthday",
     flavor: "Strawberry",
     description: "Fresh strawberry cake with real strawberry pieces in every bite."
@@ -119,7 +119,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.8,
     reviews: 134,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvGfh2xO6iQg8sPVMA_fMRK6XbflXvEvToiA&s",
+    image: "https://cakemehometonight.com/wp-content/uploads/2023/02/24.jpg",
     occasion: "Birthday",
     flavor: "Red Velvet",
     description: "Rich red velvet cake with creamy cheese frosting. A birthday favorite."
@@ -132,7 +132,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 67,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLTHCS9Mc5addsMsI2YxR6XI2I_e_qdLOBwA&s",
+    image: "https://dreamydelightsbysidra.com/cdn/shop/files/pineapple-cake-dubai.jpg?v=1755880749&width=1946",
     occasion: "Birthday",
     flavor: "Pineapple",
     description: "Light and fruity pineapple cake with pineapple filling."
@@ -160,7 +160,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.7,
     reviews: 78,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU1j4q1vekv0SkdQqw0xud9TnxmV-ibdLQPw&s",
+    image: "https://i.pinimg.com/564x/05/0d/a9/050da980aa4c90e07577573a1386401f.jpg",
     occasion: "Anniversary",
     flavor: "Chocolate",
     description: "Rich chocolate cake with chocolate shavings. A romantic treat."
@@ -173,7 +173,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.6,
     reviews: 67,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOrcxuVvfJfwsN9VoP9hZAFIlFx1sdNeyXcA&s",
+    image: "https://parisbaguette.com/wp-content/uploads/2026/03/b315abd4ef204f59a3a3c21b9870c67d-2.jpg",
     occasion: "Anniversary",
     flavor: "Strawberry",
     description: "Romantic strawberry cake with heart-shaped decorations."
@@ -186,7 +186,7 @@ const allCakes = [
     weight: "3.3 lbs",  
     rating: 4.9,
     reviews: 112,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuBvdsA-7JlgnaeqhjSIEbtJptOdfwUDYIwQ&s",
+    image: "https://i.pinimg.com/736x/02/21/10/022110515e41e0406cfea393a85e58e7.jpg",
     occasion: "Anniversary",
     flavor: "Red Velvet",
     description: "Beautiful red velvet cake with cream cheese frosting and rose decorations."
@@ -199,7 +199,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 45,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdPEM7kof9MCi_AmG2WAHhWV4hAt2xg8NK7A&s",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcJdWm6Zgpl4KVOwm9LL4L4j5RqVJ3UQgk5A&s",
     occasion: "Anniversary",
     flavor: "Pineapple",
     description: "Tropical pineapple cake perfect for celebrating love."
@@ -227,7 +227,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.6,
     reviews: 42,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT_2alqMNiGb2G9YJmh0RnDL2XUZUPkIjpxQ&s",
+    image: "https://cakestry15.com/cdn/shop/files/adventure-awaits-baby-shower-cake-3kg-chocolate-chip-noida.webp?v=1768654498&width=1946",
     occasion: "Baby Shower",
     flavor: "Chocolate",
     description: "Rich chocolate cake perfect for celebrating new arrival."
@@ -240,7 +240,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 38,
-    image: "https://artpaperwonders.us/cdn/shop/products/strawberry-slipping-baby-shower-centerpieces-cutouts-party-decoration-506191.jpg?v=1678319912&width=1946",
+    image: "https://candlescakes.com/cdn/shop/files/Untitleddesign_13_21b4fc4c-137c-4bec-a91b-3df778e478ed.png?v=1759603012",
     occasion: "Baby Shower",
     flavor: "Strawberry",
     description: "Pink strawberry cake with baby booties decoration."
@@ -253,7 +253,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.7,
     reviews: 45,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8BPyv-I9fmsfgItmMXtBMhgQodRYwdm4UbQ&s",
+    image: "https://i.pinimg.com/736x/81/3a/22/813a22bb3266a26e8479206ea4c9f59a.jpg",
     occasion: "Baby Shower",
     flavor: "Blueberry",
     description: "Blueberry cake with blue decorations for baby boy."
@@ -266,7 +266,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.4,
     reviews: 29,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBdfmvWlumN92EXR_hsiv1HLtPiyXvQ_O8Pw&s",
+    image: "https://i.pinimg.com/736x/96/d3/81/96d3817b6dbe6fde6c73792d9db9ef48.jpg",
     occasion: "Baby Shower",
     flavor: "Pineapple",
     description: "Tropical pineapple cake with cute baby animals."
@@ -281,7 +281,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 89,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShu49fU5qRWu8bpUUPpsAiSRLh4EOfiKGNLA&s",
+    image: "https://gastronomia-foodtoorder.dapaolo.com.sg/cdn/shop/files/dapaolo_kid_vanillacake_01_grande.jpg?v=1752830381",
     occasion: "Party",
     flavor: "Vanilla",
     description: "Fun vanilla cake perfect for any party celebration."
@@ -307,7 +307,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.5,
     reviews: 76,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSreg15Wdos4-1c0UWTdfxhFLOB59XWhopL0A&s",
+    image: "https://i.pinimg.com/736x/f4/b4/f1/f4b4f1c3b02cb806b7a792bdbe893089.jpg",
     occasion: "Party",
     flavor: "Strawberry",
     description: "Fresh strawberry cake with colorful sprinkles."
@@ -320,7 +320,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.8,
     reviews: 112,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-MrpbxbPVjFQEC59OwpCzWtOC4bZYvhCPVA&s",
+    image: "https://easyweeknightrecipes.com/wp-content/uploads/2022/02/red-velvet-cake-3.jpg",
     occasion: "Party",
     flavor: "Red Velvet",
     description: "Stunning red velvet cake that will be party highlight."
@@ -333,7 +333,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.4,
     reviews: 56,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFejiZK2xhyfWnpgHh-m6SAUHlKdLUhQB8Gw&s",
+    image: "https://www.edithpatisserie.com/image/cache/catalog/Custom%20Cake/Rustic%20Pineapple%20Topped%20Cake-550x550.jpg",
     occasion: "Party",
     flavor: "Pineapple",
     description: "Tropical pineapple cake for fun parties."
@@ -346,7 +346,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.7,
     reviews: 67,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9X32SV4Y1kwnmU_oQKMJOc8othB5m2fsXEA&s",
+    image: "https://susanbringsdessert.com/wp-content/uploads/2023/06/Lemon-Blueberry-Mascarpone-Cake-30-1.jpg",
     occasion: "Party",
     flavor: "Blueberry",
     description: "Delicious blueberry cake with cream cheese frosting."
@@ -359,7 +359,7 @@ const allCakes = [
     weight: "3.3 lbs",  
     rating: 4.9,
     reviews: 134,
-    image: "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400",
+    image: "https://simply-delicious-food.com/wp-content/uploads/2015/04/IMG_1393-500x500.jpg",
     occasion: "Birthday",
     flavor: "Chocolate",
     description: "Double the chocolate, double the fun!"
@@ -372,7 +372,7 @@ const allCakes = [
     weight: "2.2 lbs",  
     rating: 4.6,
     reviews: 89,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCzsLv564DP1eOtSKZFqs5Uc2-4ZoYW8ASgw&s",
+    image: "https://orders.nuggetmarkets.net/media/24/04/0024508100000.jpg",
     occasion: "Anniversary",
     flavor: "Strawberry",
     description: "A delightful strawberry cake for special moments."
@@ -384,7 +384,7 @@ const allCakes = [
     weight: "6 pcs",  
     rating: 4.7,
     reviews: 156,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqtjdOG2nZvJ797UsIZPR52ZbQgX9wvcsmYg&s",
+    image: "https://www.allrecipes.com/thmb/W5Ou0-fSTAHi5vM9FdJkplRzgNQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/212429-red-velvet-cupcakes-ddmfs-0178-3x4-hero-e5cd9e2684dd4d90b40d9aa0d42e3ee2.jpg",
     occasion: "Party",
     flavor: "Red Velvet",
     description: "Pack of 6 delicious red velvet cupcakes."
@@ -397,7 +397,7 @@ const allCakes = [
     weight: "4.4 lbs", 
     rating: 4.5,
     reviews: 45,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1tZzm0wPneh-iHlB9jEcxUu_NDRm-SVNb8A&s",
+    image: "https://sentimentsexpress.com/cdn/shop/files/PineappleCake.png?v=1750942647",
     occasion: "Wedding",
     flavor: "Pineapple",
     description: "Special pineapple cake for your special day."
